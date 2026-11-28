@@ -100,6 +100,7 @@ Bagi provider ISP yang memblokir domain DoH/DoT, silakan kontak kami di [dukunga
 
 <div align="center">
 
+<!--
 ## Sponsor
 
 *Penyedia VPS yang berorientasi pada kebebasan dan netral untuk kebutuhannya.*
@@ -107,6 +108,7 @@ Bagi provider ISP yang memblokir domain DoH/DoT, silakan kontak kami di [dukunga
 | <a href="https://qdei.co">![QDEI Cloud](https://qdei.co/_next/image?url=%2Fimages%2Flogo.png&w=256&q=75)</a> | 
 | - |
 | <p align="center">[qdei.co](https://qdei.co)</p> |
+//-->
 
 <!--
 | <a href="https://qdei.co">![QDEI Cloud](https://qdei.co/_next/image?url=%2Fimages%2Flogo.png&w=256&q=75)</a> | <a href="https://atharva.co.id"><img src="https://www.atharva.co.id/assets/atharva-logo-white-jdBmQylO.png" width="380"></a> |

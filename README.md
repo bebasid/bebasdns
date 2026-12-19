@@ -251,8 +251,8 @@ Daftar isi status peladen:
 | --- | --- | --- |
 | [SSL Security Test ImmuniWeb DoH](http://immuniweb.com/ssl/dns.bebasid.com/3llU1pnj/) | **A+** | 19 Desember 2026 |
 | [SSL Security Test ImmuniWeb TLS](https://www.immuniweb.com/ssl/dns.bebasid.com/eXTIDCnu/) | **A+** | 19 Desember 2026 |
-| [SSL Labs IPv4/IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com) | **A+** | 19 Desember 2026 |
-| [SSL Labs IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com&s=2406%3a7540%3a1600%3a0%3a103%3a155%3a191%3a184) | **A+** | 19 Desember 2026 |
+| [SSL Labs IPv4/IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com) | **A** | 19 Desember 2026 |
+| [SSL Labs IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com&s=2406%3a7540%3a1600%3a0%3a103%3a155%3a191%3a184) | **A** | 19 Desember 2026 |
 | [Is your site IPv6 ready?](https://ready.chair6.net/?url=https%3A%2F%2Fdns.bebasid.com%2Fdns-query) | **PASS** |-|
 
 ## Isi Tutorial dan Bertanya

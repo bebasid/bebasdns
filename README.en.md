@@ -249,10 +249,10 @@ List of server status:
 
 | SSL Sites | Grade | Latest Update Date |
 | --- | --- | --- |
-| [SSL Security Test ImmuniWeb DoH](https://www.immuniweb.com/ssl/dns.bebasid.com/0olenw8Q/) | **A+** | 17 December 2023 |
-| [SSL Security Test ImmuniWeb TLS](https://www.immuniweb.com/ssl/dns.bebasid.com/Q4537Du7/) | **A+** | 17 December 2023 |
-| [SSL Labs IPv4/IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com) | **A+** | 17 December 2023 |
-| [SSL Labs IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com&s=2a06%3a9f44%3af3e0%3abeba%3a51d%3a0%3a0%3a53) | **A+** | 17 December 2023 |
+| [SSL Security Test ImmuniWeb DoH](https://www.immuniweb.com/ssl/dns.bebasid.com/3llU1pnj/) | **A+** | 19 December 2026 |
+| [SSL Security Test ImmuniWeb TLS](https://www.immuniweb.com/ssl/dns.bebasid.com/eXTIDCnu/) | **A+** | 19 December 2026 |
+| [SSL Labs IPv4/IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com) | **A** | 19 December 2026 |
+| [SSL Labs IPv6](https://www.ssllabs.com/ssltest/analyze.html?d=dns.bebasid.com&s=2406%3a7540%3a1600%3a0%3a103%3a155%3a191%3a184) | **A** | 19 December 2026 |
 | [Is your site IPv6 ready?](https://ready.chair6.net/?url=https%3A%2F%2Fdns.bebasid.com%2Fdns-query) | **PASS** | - |
 
 ## List of Tutorials and Questions
